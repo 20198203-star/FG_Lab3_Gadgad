@@ -1,0 +1,17 @@
+* {
+  max-width: 1280px;
+  margin: auto;
+  padding: 0;
+  text-align: center;
+  color: black;
+  padding: 10px;;
+}
+
+button {
+  margin: 10px;
+  background-color: bisque;
+}
+
+p {
+  font-size: 10px;
+}
